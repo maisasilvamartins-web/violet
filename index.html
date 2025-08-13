@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Violet - Streaming de Trailers</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <i class="fas fa-play-circle"></i>
+                    <span>Violet</span>
+                </div>
+                <div class="search-bar">
+                    <input type="text" id="searchInput" placeholder="Buscar trailers...">
+                    <button id="searchBtn"><i class="fas fa-search"></i></button>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link active">Início</a></li>
+                    <li><a href="#categories" class="nav-link">Categorias</a></li>
+                    <li><a href="#trending" class="nav-link">Em Alta</a></li>
+                    <li><a href="#favorites" class="nav-link">Favoritos</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1 class="hero-title">Bem-vindo ao Violet</h1>
+            <p class="hero-subtitle">Descubra os melhores trailers dos filmes mais aguardados</p>
+            <button class="cta-button">Explorar Agora</button>
+        </div>
+        <div class="hero-video">
+            <video autoplay muted loop>
+                <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+            </video>
+        </div>
+    </section>
+
+    <!-- Categorias -->
+    <section class="categories" id="categories">
+        <div class="container">
+            <h2 class="section-title">Categorias</h2>
+            <div class="category-list">
+                <div class="category-item" data-category="action">
+                    <i class="fas fa-explosion"></i>
+                    <span>Ação</span>
+                </div>
+                <div class="category-item" data-category="comedy">
+                    <i class="fas fa-laugh"></i>
+                    <span>Comédia</span>
+                </div>
+                <div class="category-item" data-category="drama">
+                    <i class="fas fa-theater-masks"></i>
+                    <span>Drama</span>
+                </div>
+                <div class="category-item" data-category="horror">
+                    <i class="fas fa-ghost"></i>
+                    <span>Terror</span>
+                </div>
+                <div class="category-item" data-category="scifi">
+                    <i class="fas fa-rocket"></i>
+                    <span>Ficção</span>
+                </div>
+                <div class="category-item" data-category="romance">
+                    <i class="fas fa-heart"></i>
+                    <span>Romance</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trailers em Destaque -->
+    <section class="featured" id="trending">
+        <div class="container">
+            <h2 class="section-title">Em Destaque</h2>
+            <div class="trailer-grid" id="featuredTrailers">
+                <!-- Trailers serão inseridos via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Lançamentos -->
+    <section class="new-releases">
+        <div class="container">
+            <h2 class="section-title">Novos Lançamentos</h2>
+            <div class="trailer-carousel" id="newReleases">
+                <button class="carousel-btn prev" id="prevBtn">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <div class="carousel-container">
+                    <div class="carousel-track" id="carouselTrack">
+                        <!-- Trailers serão inseridos via JavaScript -->
+                    </div>
+                </div>
+                <button class="carousel-btn next" id="nextBtn">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal Player -->
+    <div class="modal" id="videoModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="video-container">
+                <iframe id="videoPlayer" src="" frameborder="0" allowfullscreen></iframe>
+            </div>
+            <div class="video-info">
+                <h3 id="videoTitle"></h3>
+                <p id="videoDescription"></p>
+                <div class="video-actions">
+                    <button class="action-btn like-btn">
+                        <i class="fas fa-thumbs-up"></i> Curtir
+                    </button>
+                    <button class="action-btn favorite-btn">
+                        <i class="fas fa-heart"></i> Favoritar
+                    </button>
+                    <button class="action-btn share-btn">
+                        <i class="fas fa-share"></i> Compartilhar
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Violet</h3>
+                    <p>Sua plataforma de streaming de trailers favorita</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#">Sobre</a></li>
+                        <li><a href="#">Contato</a></li>
+                        <li><a href="#">Termos de Uso</a></li>
+                        <li><a href="#">Privacidade</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Receba as novidades em primeira mão</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Seu email">
+                        <button type="submit">Inscrever</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Violet. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
